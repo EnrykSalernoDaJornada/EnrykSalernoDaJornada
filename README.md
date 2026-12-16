@@ -3,7 +3,7 @@
 #### Connect with me: <a target=_blank href="https://www.linkedin.com/in/enryksalernodajornada?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkdin-logo"  /></a>
 
 
-My name is Enryk Salerno, I am a Front End developer, I am currently creating projects with;
+My name is Enryk Salerno,developer, I am currently creating projects with;
 <br>
 <br>
 
