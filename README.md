@@ -1,4 +1,4 @@
-nryk Salerno
+Enryk Salerno
 Estudante de ADS | Java | Backend Developer em formação
 
 Estudante de Análise e Desenvolvimento de Sistemas, atualmente no 3º semestre. Estou desenvolvendo minhas habilidades em Java, lógica de programação e desenvolvimento de software.
